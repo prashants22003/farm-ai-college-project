@@ -1,0 +1,11 @@
+[
+  {
+    "id": "d3c4c693-efc8-4fe3-8632-5cf434f704a5",
+    "timestamp": "2026-04-28T14:24:43.793853",
+    "crop_name": "Paddy",
+    "stage": "Vegetative",
+    "water_used_liters": 120.0,
+    "fertilizer_kg": 10.0,
+    "note": ""
+  }
+]

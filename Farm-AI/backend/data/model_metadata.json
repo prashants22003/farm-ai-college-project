@@ -1,0 +1,13 @@
+{
+  "model_name": "farmageddon_rule_engine_v1",
+  "type": "deterministic_scoring",
+  "features": {
+    "soil_moisture_weight": 0.55,
+    "temperature_weight": 0.3,
+    "rain_relief_weight": -0.25,
+    "humidity_risk_weight": 0.45,
+    "rain_risk_weight": 0.35,
+    "temp_risk_weight": 0.2
+  },
+  "notes": "This is a mock AI model for V1 submission. LLM and trained models can replace this in V2."
+}

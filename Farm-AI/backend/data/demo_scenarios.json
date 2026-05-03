@@ -1,0 +1,38 @@
+[
+  {
+    "id": "heatwave-irrigation-emergency",
+    "title": "Heatwave Irrigation Emergency",
+    "description": "A dry heatwave with rapid moisture loss.",
+    "objective": "Protect crops from stress while optimizing water usage.",
+    "soil_moisture": 23,
+    "humidity": 34,
+    "temperature_c": 41,
+    "rainfall_mm": 0,
+    "crop_type": "Maize",
+    "expected_outcome": "Irrigate Now with low pest risk"
+  },
+  {
+    "id": "humid-pest-week",
+    "title": "Pest-Risk Humid Week",
+    "description": "Persistent humidity and rain elevate disease pressure.",
+    "objective": "Limit overwatering while monitoring pest risks.",
+    "soil_moisture": 48,
+    "humidity": 82,
+    "temperature_c": 29,
+    "rainfall_mm": 16,
+    "crop_type": "Paddy",
+    "expected_outcome": "Delay/Reduce irrigation with elevated pest risk"
+  },
+  {
+    "id": "balanced-low-risk",
+    "title": "Balanced Low-Risk Week",
+    "description": "Stable weather supports efficient routine operations.",
+    "objective": "Maintain growth with minimal intervention.",
+    "soil_moisture": 55,
+    "humidity": 51,
+    "temperature_c": 27,
+    "rainfall_mm": 5,
+    "crop_type": "Groundnut",
+    "expected_outcome": "Delay irrigation and continue monitoring"
+  }
+]

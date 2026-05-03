@@ -1,0 +1,329 @@
+[
+  {
+    "requested_at": "2026-04-28T13:10:31.827386",
+    "request": {
+      "lat": null,
+      "lon": null,
+      "city": "Hyderabad"
+    },
+    "current": {
+      "timestamp": "2026-04-28T13:01:48",
+      "location": "Hyderabad",
+      "lat": 17.3753,
+      "lon": 78.4744,
+      "temp_c": 36.23,
+      "humidity": 26,
+      "wind_speed": 6.17,
+      "rainfall_mm": 0.0,
+      "condition": "Haze"
+    }
+  },
+  {
+    "requested_at": "2026-04-28T14:10:51.563286",
+    "request": {
+      "lat": null,
+      "lon": null,
+      "city": "Hyderabad"
+    },
+    "current": {
+      "timestamp": "2026-04-28T14:02:11",
+      "location": "Hyderabad",
+      "lat": 17.3753,
+      "lon": 78.4744,
+      "temp_c": 34.23,
+      "humidity": 33,
+      "wind_speed": 6.69,
+      "rainfall_mm": 0.0,
+      "condition": "Haze"
+    }
+  },
+  {
+    "requested_at": "2026-04-28T14:18:58.622186",
+    "request": {
+      "lat": null,
+      "lon": null,
+      "city": "Hyderabad"
+    },
+    "current": {
+      "timestamp": "2026-04-28T14:07:35",
+      "location": "Hyderabad",
+      "lat": 17.3753,
+      "lon": 78.4744,
+      "temp_c": 30.23,
+      "humidity": 51,
+      "wind_speed": 5.14,
+      "rainfall_mm": 0.0,
+      "condition": "Haze"
+    }
+  },
+  {
+    "requested_at": "2026-04-28T14:45:24.721644",
+    "request": {
+      "lat": null,
+      "lon": null,
+      "city": "Hyderabad"
+    },
+    "current": {
+      "timestamp": "2026-04-28T14:39:35",
+      "location": "Hyderabad",
+      "lat": 17.3753,
+      "lon": 78.4744,
+      "temp_c": 29.23,
+      "humidity": 48,
+      "wind_speed": 5.14,
+      "rainfall_mm": 0.0,
+      "condition": "Haze"
+    }
+  },
+  {
+    "requested_at": "2026-04-28T14:45:32.807529",
+    "request": {
+      "lat": null,
+      "lon": null,
+      "city": "Hyderabad"
+    },
+    "current": {
+      "timestamp": "2026-04-28T14:39:35",
+      "location": "Hyderabad",
+      "lat": 17.3753,
+      "lon": 78.4744,
+      "temp_c": 29.23,
+      "humidity": 48,
+      "wind_speed": 5.14,
+      "rainfall_mm": 0.0,
+      "condition": "Haze"
+    }
+  },
+  {
+    "requested_at": "2026-04-28T14:48:50.885302",
+    "request": {
+      "lat": null,
+      "lon": null,
+      "city": "Hyderabad"
+    },
+    "current": {
+      "timestamp": "2026-04-28T14:39:35",
+      "location": "Hyderabad",
+      "lat": 17.3753,
+      "lon": 78.4744,
+      "temp_c": 29.23,
+      "humidity": 48,
+      "wind_speed": 5.14,
+      "rainfall_mm": 0.0,
+      "condition": "Haze"
+    }
+  },
+  {
+    "requested_at": "2026-04-28T14:48:51.140547",
+    "request": {
+      "lat": null,
+      "lon": null,
+      "city": "Hyderabad"
+    },
+    "current": {
+      "timestamp": "2026-04-28T14:39:35",
+      "location": "Hyderabad",
+      "lat": 17.3753,
+      "lon": 78.4744,
+      "temp_c": 29.23,
+      "humidity": 48,
+      "wind_speed": 5.14,
+      "rainfall_mm": 0.0,
+      "condition": "Haze"
+    }
+  },
+  {
+    "requested_at": "2026-04-28T17:45:53.049367",
+    "request": {
+      "lat": null,
+      "lon": null,
+      "city": "Hyderabad"
+    },
+    "current": {
+      "timestamp": "2026-04-28T17:40:42",
+      "location": "Hyderabad",
+      "lat": 17.3753,
+      "lon": 78.4744,
+      "temp_c": 28.73,
+      "humidity": 44,
+      "wind_speed": 4.63,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-04-28T17:49:58.667073",
+    "request": {
+      "lat": null,
+      "lon": null,
+      "city": "Hyderabad"
+    },
+    "current": {
+      "timestamp": "2026-04-28T17:40:42",
+      "location": "Hyderabad",
+      "lat": 17.3753,
+      "lon": 78.4744,
+      "temp_c": 28.73,
+      "humidity": 44,
+      "wind_speed": 4.63,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-04-28T17:49:58.762596",
+    "request": {
+      "lat": null,
+      "lon": null,
+      "city": "Hyderabad"
+    },
+    "current": {
+      "timestamp": "2026-04-28T17:40:42",
+      "location": "Hyderabad",
+      "lat": 17.3753,
+      "lon": 78.4744,
+      "temp_c": 28.73,
+      "humidity": 44,
+      "wind_speed": 4.63,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-04-28T19:02:49.486460",
+    "request": {
+      "lat": null,
+      "lon": null,
+      "city": "Hyderabad"
+    },
+    "current": {
+      "timestamp": "2026-04-28T18:59:31",
+      "location": "Hyderabad",
+      "lat": 17.3753,
+      "lon": 78.4744,
+      "temp_c": 27.73,
+      "humidity": 47,
+      "wind_speed": 4.12,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-04-28T19:03:06.664738",
+    "request": {
+      "lat": null,
+      "lon": null,
+      "city": "Hyderabad"
+    },
+    "current": {
+      "timestamp": "2026-04-28T18:59:31",
+      "location": "Hyderabad",
+      "lat": 17.3753,
+      "lon": 78.4744,
+      "temp_c": 27.73,
+      "humidity": 47,
+      "wind_speed": 4.12,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-04-28T19:58:04.766954",
+    "request": {
+      "lat": null,
+      "lon": null,
+      "city": "Hyderabad"
+    },
+    "current": {
+      "timestamp": "2026-04-28T19:49:34",
+      "location": "Hyderabad",
+      "lat": 17.3753,
+      "lon": 78.4744,
+      "temp_c": 26.73,
+      "humidity": 50,
+      "wind_speed": 3.6,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-04-28T20:06:49.495175",
+    "request": {
+      "lat": null,
+      "lon": null,
+      "city": "Hyderabad"
+    },
+    "current": {
+      "timestamp": "2026-04-28T19:59:49",
+      "location": "Hyderabad",
+      "lat": 17.3753,
+      "lon": 78.4744,
+      "temp_c": 26.73,
+      "humidity": 50,
+      "wind_speed": 3.6,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-04-28T20:14:41.919785",
+    "request": {
+      "lat": null,
+      "lon": null,
+      "city": "Hyderabad"
+    },
+    "current": {
+      "timestamp": "2026-04-28T20:11:33",
+      "location": "Hyderabad",
+      "lat": 17.3753,
+      "lon": 78.4744,
+      "temp_c": 26.73,
+      "humidity": 53,
+      "wind_speed": 3.6,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-05-03T21:11:24.928740",
+    "request": {
+      "farm_id": "farm_ed0decca",
+      "lat": null,
+      "lon": null,
+      "city": null
+    },
+    "farm_id": "farm_ed0decca",
+    "current": {
+      "timestamp": "2026-05-03T21:06:30",
+      "location": "Hyderabad",
+      "lat": 17.385,
+      "lon": 78.4867,
+      "temp_c": 26.73,
+      "humidity": 53,
+      "wind_speed": 2.57,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-05-03T22:41:12.407650",
+    "request": {
+      "farm_id": "farm_ed0decca",
+      "lat": null,
+      "lon": null,
+      "city": null
+    },
+    "farm_id": "farm_ed0decca",
+    "current": {
+      "timestamp": "2026-05-03T22:37:23",
+      "location": "Hyderabad",
+      "lat": 17.385,
+      "lon": 78.4867,
+      "temp_c": 26.73,
+      "humidity": 53,
+      "wind_speed": 3.09,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  }
+]

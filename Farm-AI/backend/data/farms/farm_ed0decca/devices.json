@@ -1,0 +1,34 @@
+[
+  {
+    "device_id": "farm_ed0decca-soil",
+    "device_type": "soil_probe",
+    "status": "working",
+    "battery_pct": 100,
+    "last_seen": "2026-05-03T23:17:00+00:00",
+    "notes": "Primary soil probe online"
+  },
+  {
+    "device_id": "farm_ed0decca-weather",
+    "device_type": "weather_node",
+    "status": "working",
+    "battery_pct": 100,
+    "last_seen": "2026-05-03T23:17:00+00:00",
+    "notes": "Weather node online"
+  },
+  {
+    "device_id": "farm_ed0decca-flow",
+    "device_type": "flow_meter",
+    "status": "working",
+    "battery_pct": 100,
+    "last_seen": "2026-05-03T23:17:00+00:00",
+    "notes": "Flow meter online"
+  },
+  {
+    "device_id": "farm_ed0decca-gateway",
+    "device_type": "gateway",
+    "status": "working",
+    "battery_pct": 100,
+    "last_seen": "2026-05-03T23:17:00+00:00",
+    "notes": "IoT gateway online"
+  }
+]

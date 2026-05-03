@@ -1,0 +1,522 @@
+[
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T21:07:00Z",
+    "soil_moisture": 64.02,
+    "humidity": 72.31,
+    "temperature_c": 14.65,
+    "rainfall_mm": 0.0,
+    "wind_speed": 3.16,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T21:09:00Z",
+    "soil_moisture": 64.06,
+    "humidity": 72.31,
+    "temperature_c": 14.65,
+    "rainfall_mm": 0.0,
+    "wind_speed": 3.15,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T21:11:00Z",
+    "soil_moisture": 64.11,
+    "humidity": 72.31,
+    "temperature_c": 14.65,
+    "rainfall_mm": 0.0,
+    "wind_speed": 3.14,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T21:13:00Z",
+    "soil_moisture": 64.15,
+    "humidity": 72.3,
+    "temperature_c": 14.66,
+    "rainfall_mm": 0.0,
+    "wind_speed": 3.13,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T21:15:00Z",
+    "soil_moisture": 64.19,
+    "humidity": 72.3,
+    "temperature_c": 14.66,
+    "rainfall_mm": 0.0,
+    "wind_speed": 3.12,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T21:17:00Z",
+    "soil_moisture": 64.23,
+    "humidity": 72.29,
+    "temperature_c": 14.67,
+    "rainfall_mm": 0.0,
+    "wind_speed": 3.1,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T21:19:00Z",
+    "soil_moisture": 64.27,
+    "humidity": 72.28,
+    "temperature_c": 14.67,
+    "rainfall_mm": 0.0,
+    "wind_speed": 3.09,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T21:21:00Z",
+    "soil_moisture": 64.31,
+    "humidity": 72.27,
+    "temperature_c": 14.68,
+    "rainfall_mm": 0.0,
+    "wind_speed": 3.08,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T21:23:00Z",
+    "soil_moisture": 64.35,
+    "humidity": 72.26,
+    "temperature_c": 14.69,
+    "rainfall_mm": 0.0,
+    "wind_speed": 3.07,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T21:25:00Z",
+    "soil_moisture": 64.39,
+    "humidity": 72.25,
+    "temperature_c": 14.69,
+    "rainfall_mm": 0.0,
+    "wind_speed": 3.06,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T21:27:00Z",
+    "soil_moisture": 64.43,
+    "humidity": 72.24,
+    "temperature_c": 14.7,
+    "rainfall_mm": 0.0,
+    "wind_speed": 3.05,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T21:29:00Z",
+    "soil_moisture": 64.47,
+    "humidity": 72.23,
+    "temperature_c": 14.71,
+    "rainfall_mm": 0.0,
+    "wind_speed": 3.03,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T21:31:00Z",
+    "soil_moisture": 64.51,
+    "humidity": 72.22,
+    "temperature_c": 14.72,
+    "rainfall_mm": 0.0,
+    "wind_speed": 3.02,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T21:33:00Z",
+    "soil_moisture": 64.55,
+    "humidity": 72.2,
+    "temperature_c": 14.73,
+    "rainfall_mm": 0.0,
+    "wind_speed": 3.01,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T21:35:00Z",
+    "soil_moisture": 64.59,
+    "humidity": 72.19,
+    "temperature_c": 14.75,
+    "rainfall_mm": 0.0,
+    "wind_speed": 3.0,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T21:37:00Z",
+    "soil_moisture": 64.63,
+    "humidity": 72.17,
+    "temperature_c": 14.76,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.99,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T21:39:00Z",
+    "soil_moisture": 64.67,
+    "humidity": 72.15,
+    "temperature_c": 14.77,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.97,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T21:41:00Z",
+    "soil_moisture": 64.71,
+    "humidity": 72.14,
+    "temperature_c": 14.79,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.96,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T21:43:00Z",
+    "soil_moisture": 64.74,
+    "humidity": 72.12,
+    "temperature_c": 14.8,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.95,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T21:45:00Z",
+    "soil_moisture": 64.78,
+    "humidity": 72.1,
+    "temperature_c": 14.81,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.94,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T21:47:00Z",
+    "soil_moisture": 64.82,
+    "humidity": 72.08,
+    "temperature_c": 14.83,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.92,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T21:49:00Z",
+    "soil_moisture": 64.85,
+    "humidity": 72.06,
+    "temperature_c": 14.85,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.91,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T21:51:00Z",
+    "soil_moisture": 64.89,
+    "humidity": 72.03,
+    "temperature_c": 14.86,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.9,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T21:53:00Z",
+    "soil_moisture": 64.93,
+    "humidity": 72.01,
+    "temperature_c": 14.88,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.89,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T21:55:00Z",
+    "soil_moisture": 64.96,
+    "humidity": 71.99,
+    "temperature_c": 14.9,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.87,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T21:57:00Z",
+    "soil_moisture": 65.0,
+    "humidity": 71.96,
+    "temperature_c": 14.92,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.86,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T22:27:00Z",
+    "soil_moisture": 65.49,
+    "humidity": 71.48,
+    "temperature_c": 15.29,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.67,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T22:29:00Z",
+    "soil_moisture": 65.52,
+    "humidity": 71.44,
+    "temperature_c": 15.32,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.65,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T22:31:00Z",
+    "soil_moisture": 65.55,
+    "humidity": 71.4,
+    "temperature_c": 15.35,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.64,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T22:33:00Z",
+    "soil_moisture": 65.58,
+    "humidity": 71.36,
+    "temperature_c": 15.38,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.63,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T22:35:00Z",
+    "soil_moisture": 65.61,
+    "humidity": 71.32,
+    "temperature_c": 15.41,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.61,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T22:37:00Z",
+    "soil_moisture": 65.64,
+    "humidity": 71.28,
+    "temperature_c": 15.45,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.6,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T22:39:00Z",
+    "soil_moisture": 65.67,
+    "humidity": 71.24,
+    "temperature_c": 15.48,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.59,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T22:41:00Z",
+    "soil_moisture": 65.69,
+    "humidity": 71.19,
+    "temperature_c": 15.51,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.57,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T22:43:00Z",
+    "soil_moisture": 65.72,
+    "humidity": 71.15,
+    "temperature_c": 15.55,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.56,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T22:45:00Z",
+    "soil_moisture": 65.75,
+    "humidity": 71.1,
+    "temperature_c": 15.58,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.54,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T22:47:00Z",
+    "soil_moisture": 65.78,
+    "humidity": 71.06,
+    "temperature_c": 15.62,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.53,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T22:49:00Z",
+    "soil_moisture": 65.8,
+    "humidity": 71.01,
+    "temperature_c": 15.65,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.52,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T22:51:00Z",
+    "soil_moisture": 65.83,
+    "humidity": 70.96,
+    "temperature_c": 15.69,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.5,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T22:53:00Z",
+    "soil_moisture": 65.85,
+    "humidity": 70.91,
+    "temperature_c": 15.73,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.49,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T22:55:00Z",
+    "soil_moisture": 65.88,
+    "humidity": 70.86,
+    "temperature_c": 15.77,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.48,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T22:57:00Z",
+    "soil_moisture": 65.9,
+    "humidity": 70.81,
+    "temperature_c": 15.81,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.46,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T22:59:00Z",
+    "soil_moisture": 65.93,
+    "humidity": 70.76,
+    "temperature_c": 15.85,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.45,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T23:01:00Z",
+    "soil_moisture": 65.95,
+    "humidity": 70.71,
+    "temperature_c": 15.89,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.43,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T23:03:00Z",
+    "soil_moisture": 65.98,
+    "humidity": 70.66,
+    "temperature_c": 15.93,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.42,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T23:05:00Z",
+    "soil_moisture": 66.0,
+    "humidity": 70.6,
+    "temperature_c": 15.97,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.41,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T23:07:00Z",
+    "soil_moisture": 66.02,
+    "humidity": 70.55,
+    "temperature_c": 16.01,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.39,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T23:09:00Z",
+    "soil_moisture": 66.05,
+    "humidity": 70.49,
+    "temperature_c": 16.05,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.38,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T23:11:00Z",
+    "soil_moisture": 66.07,
+    "humidity": 70.44,
+    "temperature_c": 16.1,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.37,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T23:13:00Z",
+    "soil_moisture": 66.09,
+    "humidity": 70.38,
+    "temperature_c": 16.14,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.35,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T23:15:00Z",
+    "soil_moisture": 66.11,
+    "humidity": 70.32,
+    "temperature_c": 16.18,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.34,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T23:17:00Z",
+    "soil_moisture": 66.13,
+    "humidity": 70.27,
+    "temperature_c": 16.23,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.32,
+    "irrigation_active": false
+  }
+]
