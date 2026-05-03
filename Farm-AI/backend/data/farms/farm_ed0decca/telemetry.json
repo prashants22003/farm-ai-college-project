@@ -518,5 +518,35 @@
     "rainfall_mm": 0.0,
     "wind_speed": 2.32,
     "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T23:19:00Z",
+    "soil_moisture": 66.15,
+    "humidity": 70.21,
+    "temperature_c": 16.28,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.31,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T23:21:00Z",
+    "soil_moisture": 66.17,
+    "humidity": 70.15,
+    "temperature_c": 16.32,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.3,
+    "irrigation_active": false
+  },
+  {
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-03T23:23:00Z",
+    "soil_moisture": 66.19,
+    "humidity": 70.09,
+    "temperature_c": 16.37,
+    "rainfall_mm": 0.0,
+    "wind_speed": 2.28,
+    "irrigation_active": false
   }
 ]
