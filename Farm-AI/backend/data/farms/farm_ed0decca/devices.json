@@ -4,7 +4,7 @@
     "device_type": "soil_probe",
     "status": "working",
     "battery_pct": 100,
-    "last_seen": "2026-05-03T23:23:00+00:00",
+    "last_seen": "2026-05-05T06:43:00+00:00",
     "notes": "Primary soil probe online"
   },
   {
@@ -12,7 +12,7 @@
     "device_type": "weather_node",
     "status": "working",
     "battery_pct": 100,
-    "last_seen": "2026-05-03T23:23:00+00:00",
+    "last_seen": "2026-05-05T06:43:00+00:00",
     "notes": "Weather node online"
   },
   {
@@ -20,7 +20,7 @@
     "device_type": "flow_meter",
     "status": "working",
     "battery_pct": 100,
-    "last_seen": "2026-05-03T23:23:00+00:00",
+    "last_seen": "2026-05-05T06:43:00+00:00",
     "notes": "Flow meter online"
   },
   {
@@ -28,7 +28,7 @@
     "device_type": "gateway",
     "status": "working",
     "battery_pct": 100,
-    "last_seen": "2026-05-03T23:23:00+00:00",
+    "last_seen": "2026-05-05T06:43:00+00:00",
     "notes": "IoT gateway online"
   }
 ]

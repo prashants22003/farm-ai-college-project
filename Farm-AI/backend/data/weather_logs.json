@@ -325,5 +325,572 @@
       "rainfall_mm": 0.0,
       "condition": "Clouds"
     }
+  },
+  {
+    "requested_at": "2026-05-04T05:13:29.732342",
+    "request": {
+      "farm_id": "farm_ed0decca",
+      "lat": null,
+      "lon": null,
+      "city": null
+    },
+    "farm_id": "farm_ed0decca",
+    "current": {
+      "timestamp": "2026-05-04T05:07:45",
+      "location": "Hyderabad",
+      "lat": 17.385,
+      "lon": 78.4867,
+      "temp_c": 36.23,
+      "humidity": 17,
+      "wind_speed": 5.14,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-05-04T05:14:47.146246",
+    "request": {
+      "farm_id": "farm_ed0decca",
+      "lat": null,
+      "lon": null,
+      "city": null
+    },
+    "farm_id": "farm_ed0decca",
+    "current": {
+      "timestamp": "2026-05-04T05:07:45",
+      "location": "Hyderabad",
+      "lat": 17.385,
+      "lon": 78.4867,
+      "temp_c": 36.23,
+      "humidity": 17,
+      "wind_speed": 5.14,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-05-04T05:14:47.428685",
+    "request": {
+      "farm_id": "farm_ed0decca",
+      "lat": null,
+      "lon": null,
+      "city": null
+    },
+    "farm_id": "farm_ed0decca",
+    "current": {
+      "timestamp": "2026-05-04T05:07:45",
+      "location": "Hyderabad",
+      "lat": 17.385,
+      "lon": 78.4867,
+      "temp_c": 36.23,
+      "humidity": 17,
+      "wind_speed": 5.14,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-05-04T05:14:55.580576",
+    "request": {
+      "farm_id": "farm_ed0decca",
+      "lat": null,
+      "lon": null,
+      "city": null
+    },
+    "farm_id": "farm_ed0decca",
+    "current": {
+      "timestamp": "2026-05-04T05:07:45",
+      "location": "Hyderabad",
+      "lat": 17.385,
+      "lon": 78.4867,
+      "temp_c": 36.23,
+      "humidity": 17,
+      "wind_speed": 5.14,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-05-04T05:15:12.540812",
+    "request": {
+      "farm_id": "farm_ed0decca",
+      "lat": null,
+      "lon": null,
+      "city": null
+    },
+    "farm_id": "farm_ed0decca",
+    "current": {
+      "timestamp": "2026-05-04T05:07:45",
+      "location": "Hyderabad",
+      "lat": 17.385,
+      "lon": 78.4867,
+      "temp_c": 36.23,
+      "humidity": 17,
+      "wind_speed": 5.14,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-05-04T05:15:12.745389",
+    "request": {
+      "farm_id": "farm_ed0decca",
+      "lat": null,
+      "lon": null,
+      "city": null
+    },
+    "farm_id": "farm_ed0decca",
+    "current": {
+      "timestamp": "2026-05-04T05:07:45",
+      "location": "Hyderabad",
+      "lat": 17.385,
+      "lon": 78.4867,
+      "temp_c": 36.23,
+      "humidity": 17,
+      "wind_speed": 5.14,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-05-04T05:22:56.191274",
+    "request": {
+      "farm_id": "farm_ed0decca",
+      "lat": null,
+      "lon": null,
+      "city": null
+    },
+    "farm_id": "farm_ed0decca",
+    "current": {
+      "timestamp": "2026-05-04T05:22:55",
+      "location": "Hyderabad",
+      "lat": 17.385,
+      "lon": 78.4867,
+      "temp_c": 36.23,
+      "humidity": 17,
+      "wind_speed": 5.14,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-05-04T05:23:19.147954",
+    "request": {
+      "farm_id": "farm_ed0decca",
+      "lat": null,
+      "lon": null,
+      "city": null
+    },
+    "farm_id": "farm_ed0decca",
+    "current": {
+      "timestamp": "2026-05-04T05:22:55",
+      "location": "Hyderabad",
+      "lat": 17.385,
+      "lon": 78.4867,
+      "temp_c": 36.23,
+      "humidity": 17,
+      "wind_speed": 5.14,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-05-04T05:23:31.947841",
+    "request": {
+      "farm_id": "farm_ed0decca",
+      "lat": null,
+      "lon": null,
+      "city": null
+    },
+    "farm_id": "farm_ed0decca",
+    "current": {
+      "timestamp": "2026-05-04T05:22:55",
+      "location": "Hyderabad",
+      "lat": 17.385,
+      "lon": 78.4867,
+      "temp_c": 36.23,
+      "humidity": 17,
+      "wind_speed": 5.14,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-05-04T05:30:45.921832",
+    "request": {
+      "farm_id": "farm_ed0decca",
+      "lat": null,
+      "lon": null,
+      "city": null
+    },
+    "farm_id": "farm_ed0decca",
+    "current": {
+      "timestamp": "2026-05-04T05:22:55",
+      "location": "Hyderabad",
+      "lat": 17.385,
+      "lon": 78.4867,
+      "temp_c": 36.23,
+      "humidity": 17,
+      "wind_speed": 5.14,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-05-04T05:31:01.282357",
+    "request": {
+      "farm_id": "farm_ed0decca",
+      "lat": null,
+      "lon": null,
+      "city": null
+    },
+    "farm_id": "farm_ed0decca",
+    "current": {
+      "timestamp": "2026-05-04T05:22:55",
+      "location": "Hyderabad",
+      "lat": 17.385,
+      "lon": 78.4867,
+      "temp_c": 36.23,
+      "humidity": 17,
+      "wind_speed": 5.14,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-05-04T05:31:01.553695",
+    "request": {
+      "farm_id": "farm_ed0decca",
+      "lat": null,
+      "lon": null,
+      "city": null
+    },
+    "farm_id": "farm_ed0decca",
+    "current": {
+      "timestamp": "2026-05-04T05:22:55",
+      "location": "Hyderabad",
+      "lat": 17.385,
+      "lon": 78.4867,
+      "temp_c": 36.23,
+      "humidity": 17,
+      "wind_speed": 5.14,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-05-04T05:35:10.730258",
+    "request": {
+      "farm_id": "farm_ed0decca",
+      "lat": null,
+      "lon": null,
+      "city": null
+    },
+    "farm_id": "farm_ed0decca",
+    "current": {
+      "timestamp": "2026-05-04T05:33:57",
+      "location": "Hyderabad",
+      "lat": 17.385,
+      "lon": 78.4867,
+      "temp_c": 36.2,
+      "humidity": 17,
+      "wind_speed": 5.14,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-05-04T05:35:28.079361",
+    "request": {
+      "farm_id": "farm_ed0decca",
+      "lat": null,
+      "lon": null,
+      "city": null
+    },
+    "farm_id": "farm_ed0decca",
+    "current": {
+      "timestamp": "2026-05-04T05:33:57",
+      "location": "Hyderabad",
+      "lat": 17.385,
+      "lon": 78.4867,
+      "temp_c": 36.2,
+      "humidity": 17,
+      "wind_speed": 5.14,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-05-04T05:39:11.201396",
+    "request": {
+      "farm_id": "farm_ed0decca",
+      "lat": null,
+      "lon": null,
+      "city": null
+    },
+    "farm_id": "farm_ed0decca",
+    "current": {
+      "timestamp": "2026-05-04T05:33:57",
+      "location": "Hyderabad",
+      "lat": 17.385,
+      "lon": 78.4867,
+      "temp_c": 36.2,
+      "humidity": 17,
+      "wind_speed": 5.14,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-05-04T05:39:12.646139",
+    "request": {
+      "farm_id": "farm_ed0decca",
+      "lat": null,
+      "lon": null,
+      "city": null
+    },
+    "farm_id": "farm_ed0decca",
+    "current": {
+      "timestamp": "2026-05-04T05:33:57",
+      "location": "Hyderabad",
+      "lat": 17.385,
+      "lon": 78.4867,
+      "temp_c": 36.2,
+      "humidity": 17,
+      "wind_speed": 5.14,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-05-04T05:39:26.694581",
+    "request": {
+      "farm_id": "farm_ed0decca",
+      "lat": null,
+      "lon": null,
+      "city": null
+    },
+    "farm_id": "farm_ed0decca",
+    "current": {
+      "timestamp": "2026-05-04T05:39:26",
+      "location": "Hyderabad",
+      "lat": 17.385,
+      "lon": 78.4867,
+      "temp_c": 36.23,
+      "humidity": 17,
+      "wind_speed": 4.12,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-05-04T05:43:55.017616",
+    "request": {
+      "farm_id": "farm_ed0decca",
+      "lat": null,
+      "lon": null,
+      "city": null
+    },
+    "farm_id": "farm_ed0decca",
+    "current": {
+      "timestamp": "2026-05-04T05:39:26",
+      "location": "Hyderabad",
+      "lat": 17.385,
+      "lon": 78.4867,
+      "temp_c": 36.23,
+      "humidity": 17,
+      "wind_speed": 4.12,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-05-04T05:44:08.936117",
+    "request": {
+      "farm_id": "farm_ed0decca",
+      "lat": null,
+      "lon": null,
+      "city": null
+    },
+    "farm_id": "farm_ed0decca",
+    "current": {
+      "timestamp": "2026-05-04T05:39:26",
+      "location": "Hyderabad",
+      "lat": 17.385,
+      "lon": 78.4867,
+      "temp_c": 36.23,
+      "humidity": 17,
+      "wind_speed": 4.12,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-05-04T07:59:43.019411",
+    "request": {
+      "farm_id": "farm_ed0decca",
+      "lat": null,
+      "lon": null,
+      "city": null
+    },
+    "farm_id": "farm_ed0decca",
+    "current": {
+      "timestamp": "2026-05-04T07:55:37",
+      "location": "Hyderabad",
+      "lat": 17.385,
+      "lon": 78.4867,
+      "temp_c": 37.19,
+      "humidity": 16,
+      "wind_speed": 5.14,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-05-04T08:01:09.864435",
+    "request": {
+      "farm_id": "farm_ed0decca",
+      "lat": null,
+      "lon": null,
+      "city": null
+    },
+    "farm_id": "farm_ed0decca",
+    "current": {
+      "timestamp": "2026-05-04T07:55:37",
+      "location": "Hyderabad",
+      "lat": 17.385,
+      "lon": 78.4867,
+      "temp_c": 37.19,
+      "humidity": 16,
+      "wind_speed": 5.14,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-05-04T08:01:10.284985",
+    "request": {
+      "farm_id": "farm_ed0decca",
+      "lat": null,
+      "lon": null,
+      "city": null
+    },
+    "farm_id": "farm_ed0decca",
+    "current": {
+      "timestamp": "2026-05-04T07:55:37",
+      "location": "Hyderabad",
+      "lat": 17.385,
+      "lon": 78.4867,
+      "temp_c": 37.19,
+      "humidity": 16,
+      "wind_speed": 5.14,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-05-04T08:03:48.609119",
+    "request": {
+      "farm_id": "farm_ed0decca",
+      "lat": null,
+      "lon": null,
+      "city": null
+    },
+    "farm_id": "farm_ed0decca",
+    "current": {
+      "timestamp": "2026-05-04T07:55:37",
+      "location": "Hyderabad",
+      "lat": 17.385,
+      "lon": 78.4867,
+      "temp_c": 37.19,
+      "humidity": 16,
+      "wind_speed": 5.14,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-05-04T08:05:27.257702",
+    "request": {
+      "farm_id": "farm_ed0decca",
+      "lat": null,
+      "lon": null,
+      "city": null
+    },
+    "farm_id": "farm_ed0decca",
+    "current": {
+      "timestamp": "2026-05-04T07:55:37",
+      "location": "Hyderabad",
+      "lat": 17.385,
+      "lon": 78.4867,
+      "temp_c": 37.19,
+      "humidity": 16,
+      "wind_speed": 5.14,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-05-04T08:05:27.507640",
+    "request": {
+      "farm_id": "farm_ed0decca",
+      "lat": null,
+      "lon": null,
+      "city": null
+    },
+    "farm_id": "farm_ed0decca",
+    "current": {
+      "timestamp": "2026-05-04T07:55:37",
+      "location": "Hyderabad",
+      "lat": 17.385,
+      "lon": 78.4867,
+      "temp_c": 37.19,
+      "humidity": 16,
+      "wind_speed": 5.14,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-05-04T08:07:24.514300",
+    "request": {
+      "farm_id": "farm_ed0decca",
+      "lat": null,
+      "lon": null,
+      "city": null
+    },
+    "farm_id": "farm_ed0decca",
+    "current": {
+      "timestamp": "2026-05-04T08:06:56",
+      "location": "Hyderabad",
+      "lat": 17.385,
+      "lon": 78.4867,
+      "temp_c": 38.17,
+      "humidity": 17,
+      "wind_speed": 5.14,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
+  },
+  {
+    "requested_at": "2026-05-04T09:23:31.772509",
+    "request": {
+      "farm_id": "farm_ed0decca",
+      "lat": null,
+      "lon": null,
+      "city": null
+    },
+    "farm_id": "farm_ed0decca",
+    "current": {
+      "timestamp": "2026-05-04T09:14:17",
+      "location": "Hyderabad",
+      "lat": 17.385,
+      "lon": 78.4867,
+      "temp_c": 39.23,
+      "humidity": 14,
+      "wind_speed": 4.63,
+      "rainfall_mm": 0.0,
+      "condition": "Clouds"
+    }
   }
 ]

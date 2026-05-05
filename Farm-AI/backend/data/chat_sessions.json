@@ -73,6 +73,188 @@
       "role": "assistant",
       "content": "Farmageddon AI Demo Farm is currently stable, with soil moisture at a healthy 65.67%. However, local temperatures of 15.48\u00b0C are cooler than ideal for optimal Paddy growth. With no recent rainfall, closely monitor soil moisture levels. If soil moisture drops below 60%, initiate irrigation to maintain optimal conditions for your Paddy crop.",
       "timestamp": "2026-05-03T22:41:20.290996"
+    },
+    {
+      "role": "user",
+      "content": "[page=/] Give one sentence farm status report for today.",
+      "timestamp": "2026-05-04T05:13:29.662473"
+    },
+    {
+      "role": "assistant",
+      "content": "Your Paddy crop at Farmageddon AI Demo Farm is in good standing with soil moisture at a healthy 63.3% and temperatures around 28.9\u00b0C. While there has been no recent rainfall, current conditions are favorable for growth. To ensure consistent saturation critical for Paddy, consider a light irrigation session later today.",
+      "timestamp": "2026-05-04T05:13:33.826443"
+    },
+    {
+      "role": "user",
+      "content": "[page=/] Give one sentence farm status report for today.",
+      "timestamp": "2026-05-04T05:14:47.111709"
+    },
+    {
+      "role": "assistant",
+      "content": "Your Paddy farm currently maintains good soil moisture at 63.25%. However, with outside temperatures at a scorching 36.23\u00b0C and very low humidity (17%), your crops are under significant environmental stress. This combination rapidly increases water loss through evapotranspiration.\n\n**Recommendation:** Initiate irrigation soon to proactively maintain optimal water levels, preventing heat stress and ensuring healthy growth for your Paddy.",
+      "timestamp": "2026-05-04T05:14:52.879447"
+    },
+    {
+      "role": "user",
+      "content": "[page=/] Give one sentence farm status report for today.",
+      "timestamp": "2026-05-04T05:15:12.084144"
+    },
+    {
+      "role": "assistant",
+      "content": "Your Paddy crop at Farmageddon AI Demo Farm is currently maintaining good soil moisture at 63.25%. However, today's extreme conditions, with temperatures soaring to 36.23\u00b0C and critically low humidity at 17%, pose a significant risk. These dry conditions, coupled with no recent rainfall, will rapidly increase evapotranspiration for your water-loving Paddy. **Recommendation:** Plan to irrigate soon to replenish moisture levels, as the current environmental factors will quickly deplete soil water and stress your crop.",
+      "timestamp": "2026-05-04T05:15:17.660574"
+    },
+    {
+      "role": "user",
+      "content": "[page=/] Give one sentence farm status report for today.",
+      "timestamp": "2026-05-04T05:22:56.052440"
+    },
+    {
+      "role": "assistant",
+      "content": "Farmageddon AI Demo Farm is currently experiencing warm conditions, with your Paddy crop maintaining good soil moisture at 63.07%. However, high temperatures (36.23\u00b0C) and very low environmental humidity (17%) in Hyderabad could accelerate water loss.\n\nTo counteract the increased evapotranspiration due to high temperatures and dry air, consider initiating a light irrigation cycle to bring the soil moisture closer to full saturation for optimal Paddy growth.",
+      "timestamp": "2026-05-04T05:23:01.995789"
+    },
+    {
+      "role": "user",
+      "content": "[page=/] Give one sentence farm status report for today.",
+      "timestamp": "2026-05-04T05:30:45.590005"
+    },
+    {
+      "role": "assistant",
+      "content": "Your Farmageddon AI Demo Farm's Paddy crop currently shows a soil moisture of 62.88%. However, the latest weather reports for Hyderabad indicate high temperatures (36.23\u00b0C) and very low humidity (17%). These hot, dry conditions significantly increase evapotranspiration, posing a clear risk of rapid soil moisture depletion for your water-intensive Paddy. Therefore, I recommend initiating irrigation soon to maintain optimal high saturation, as the environmental data suggests conditions are rapidly drying out the soil.",
+      "timestamp": "2026-05-04T05:30:56.262103"
+    },
+    {
+      "role": "user",
+      "content": "[page=/] Give one sentence farm status report for today.",
+      "timestamp": "2026-05-04T05:31:01.222119"
+    },
+    {
+      "role": "assistant",
+      "content": "I can help with irrigation timing, weather interpretation, crop records, and pest-risk actions. I can see 0 crop records in your system. Scope farm: farm_ed0decca.",
+      "timestamp": "2026-05-04T05:31:02.099330"
+    },
+    {
+      "role": "user",
+      "content": "[page=/] Give one sentence farm status report for today.",
+      "timestamp": "2026-05-04T05:35:10.643105"
+    },
+    {
+      "role": "assistant",
+      "content": "I can help with irrigation timing, weather interpretation, crop records, and pest-risk actions. I can see 0 crop records in your system. Scope farm: farm_ed0decca.",
+      "timestamp": "2026-05-04T05:35:11.443257"
+    },
+    {
+      "role": "user",
+      "content": "[page=/] Give one sentence farm status report for today.",
+      "timestamp": "2026-05-04T05:39:10.770937"
+    },
+    {
+      "role": "assistant",
+      "content": "I can help with irrigation timing, weather interpretation, crop records, and pest-risk actions. I can see 1 crop records in your system. Scope farm: farm_ed0decca.",
+      "timestamp": "2026-05-04T05:39:11.673778"
+    },
+    {
+      "role": "user",
+      "content": "[page=/] Give one sentence farm status report for today.",
+      "timestamp": "2026-05-04T05:39:12.233789"
+    },
+    {
+      "role": "assistant",
+      "content": "I can help with irrigation timing, weather interpretation, crop records, and pest-risk actions. I can see 1 crop records in your system. Scope farm: farm_ed0decca.",
+      "timestamp": "2026-05-04T05:39:12.683651"
+    },
+    {
+      "role": "user",
+      "content": "[page=/] Give one sentence farm status report for today.",
+      "timestamp": "2026-05-04T05:43:54.575582"
+    },
+    {
+      "role": "assistant",
+      "content": "I can help with irrigation timing, weather interpretation, crop records, and pest-risk actions. I can see 2 crop records in your system. Scope farm: farm_ed0decca.",
+      "timestamp": "2026-05-04T05:43:55.570029"
+    },
+    {
+      "role": "user",
+      "content": "[page=/] Give one sentence farm status report for today.",
+      "timestamp": "2026-05-04T07:59:41.870518"
+    },
+    {
+      "role": "assistant",
+      "content": "Your Farmageddon AI Demo Farm is currently navigating hot conditions, with soil moisture at 58.94%. While adequate for now, local weather reports indicate high temperatures (36.23\u00b0C) and extremely low ambient humidity (17%), which will significantly increase evapotranspiration for your Paddy crop. **Risk:** This environmental stress could rapidly deplete soil moisture. I recommend a light irrigation cycle to proactively manage water levels and maintain optimal growing conditions.",
+      "timestamp": "2026-05-04T07:59:48.445924"
+    },
+    {
+      "role": "user",
+      "content": "[page=/] Give one sentence farm status report for today.",
+      "timestamp": "2026-05-04T08:01:08.853764"
+    },
+    {
+      "role": "assistant",
+      "content": "Hello!\n\nYour Farmageddon AI Demo Farm is currently experiencing high temperatures between 33-37\u00b0C, with negligible recent rainfall and very low atmospheric humidity. While soil moisture is at 58.88%, these hot and dry conditions can rapidly increase evapotranspiration for your Paddy crop.\n\n**Recommendation:** Activate irrigation soon, as the high temperatures (37.19\u00b0C) and very low external humidity (16%) will lead to significant water loss, ensuring your Paddy crop doesn't suffer from moisture stress.",
+      "timestamp": "2026-05-04T08:01:15.604163"
+    },
+    {
+      "role": "user",
+      "content": "[page=/] Give one sentence farm status report for today.",
+      "timestamp": "2026-05-04T08:03:48.151413"
+    },
+    {
+      "role": "assistant",
+      "content": "Your Paddy crop is currently stable with 58.82% soil moisture. However, the external environment presents a clear risk, with temperatures soaring to 37.19\u00b0C and humidity at a very low 16%. This combination will accelerate water loss, potentially stressing your water-intensive crop. Initiate irrigation soon to counteract the high evapotranspiration and maintain optimal moisture.",
+      "timestamp": "2026-05-04T08:03:55.763794"
+    },
+    {
+      "role": "user",
+      "content": "[page=/] Give one sentence farm status report for today.",
+      "timestamp": "2026-05-04T08:05:26.435446"
+    },
+    {
+      "role": "assistant",
+      "content": "Hello from FarmGideon!\n\nFarmageddon AI Demo Farm, currently growing Paddy, is experiencing warm conditions with temperatures around 33-37\u00b0C and some cloud cover. Current soil moisture stands at 58.76%, alongside fluctuating humidity and minimal recent rainfall. Given Paddy's critical need for consistent moisture, this level is a moderate concern under the hot conditions. I recommend initiating irrigation soon to elevate soil moisture for optimal paddy growth, counteracting the evaporative effects of high temperatures.",
+      "timestamp": "2026-05-04T08:05:34.699858"
+    },
+    {
+      "role": "user",
+      "content": "[page=/] Give one sentence farm status report for today.",
+      "timestamp": "2026-05-04T08:07:24.145699"
+    },
+    {
+      "role": "assistant",
+      "content": "Farmageddon AI Demo Farm's Paddy crop is experiencing very hot conditions today, with ambient temperatures reaching 37.19\u00b0C and low humidity. While soil moisture is at 58.7%, the minimal recent rainfall (0.47mm) and moderate wind speed indicate high evapotranspiration risk. These conditions pose a clear risk of rapid water stress for your water-intensive crop. Initiate light irrigation to proactively maintain optimal moisture levels, as the combination of high temperatures and low humidity will quickly deplete soil moisture.",
+      "timestamp": "2026-05-04T08:07:30.997213"
+    },
+    {
+      "role": "user",
+      "content": "[page=/] Give one sentence farm status report for today.",
+      "timestamp": "2026-05-04T09:23:30.720267"
+    },
+    {
+      "role": "assistant",
+      "content": "I can help with irrigation timing, weather interpretation, crop records, and pest-risk actions. I can see 2 crop records in your system. Scope farm: farm_ed0decca.",
+      "timestamp": "2026-05-04T09:23:31.707375"
+    }
+  ],
+  "dc414c8e-8551-4366-b9ba-169a7ed390d7": [
+    {
+      "role": "user",
+      "content": "[page=/chat] are you on?\n",
+      "timestamp": "2026-05-04T08:02:07.203524"
+    },
+    {
+      "role": "assistant",
+      "content": "Indeed, I'm always on, optimizing farm potential! FarmGideon AI is here, ready to help your \"Farmageddon AI Demo Farm\" thrive.\n\nLooking at your latest data, your Paddy crop shows a soil moisture of 58.82%. Given the current high temperatures (32.89\u00b0C) and low humidity (48.7%), this indicates a significant risk of water stress due to increased evapotranspiration.\n\n**Actionable Recommendation:** Initiate irrigation immediately to raise soil moisture levels, ensuring optimal growing conditions for your Paddy.",
+      "timestamp": "2026-05-04T08:02:12.524693"
+    },
+    {
+      "role": "user",
+      "content": "[page=/chat]  noted some of them have pests. What do you recommend?\n",
+      "timestamp": "2026-05-04T08:03:12.915354"
+    },
+    {
+      "role": "assistant",
+      "content": "Noted the pest presence in your Paddy crop. To optimize intervention with minimal input, I recommend you immediately scout to accurately identify the specific pest species affecting your plants. Knowing the culprit allows for a targeted, efficient management strategy, safeguarding your yield and preventing further spread.",
+      "timestamp": "2026-05-04T08:03:19.080222"
     }
   ]
 }

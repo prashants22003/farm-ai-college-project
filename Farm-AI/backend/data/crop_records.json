@@ -7,5 +7,25 @@
     "water_used_liters": 120.0,
     "fertilizer_kg": 10.0,
     "note": ""
+  },
+  {
+    "id": "6377ad64-7a83-4339-9c97-d93fae345110",
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-04T05:36:56.308915",
+    "crop_name": "Paddy",
+    "stage": "Vegetative",
+    "water_used_liters": 120.0,
+    "fertilizer_kg": 10.0,
+    "note": ""
+  },
+  {
+    "id": "1278ac49-9527-451e-a142-c56cd4354b50",
+    "farm_id": "farm_ed0decca",
+    "timestamp": "2026-05-04T05:40:27.337459",
+    "crop_name": "Paddy",
+    "stage": "Vegetative",
+    "water_used_liters": 107.0,
+    "fertilizer_kg": 7.0,
+    "note": ""
   }
 ]

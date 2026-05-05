@@ -122,5 +122,967 @@
       },
       "ai_rationale": "FarmGideon here! Your Paddy field currently has ample soil moisture at 65.67%. The cool 15.48\u00b0C temperature and 71.24% humidity mean water loss is minimal, making \"Delay Irrigation\" the smart choice to prevent overwatering and conserve resources. Pest risk is currently low, which is great news. Continue to monitor soil moisture and environmental conditions daily for optimal management."
     }
+  },
+  {
+    "timestamp": "2026-05-04T05:13:33.369799",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 63.3,
+      "humidity": 53.87,
+      "temperature_c": 28.9,
+      "rainfall_mm": 0.0,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Delay Irrigation",
+      "pest_risk": "Low",
+      "confidence": 0.95,
+      "explanation": "Soil moisture at 63.3% with 0.0mm recent rain drives irrigation decision. Humidity at 53.9% and temperature 28.9C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": 0.0,
+        "pest_score": 0.319,
+        "moisture_score": 0.0,
+        "heat_score": 0.0,
+        "rain_relief": 0.0
+      },
+      "ai_rationale": "Hello! Your Paddy field currently has good soil moisture at 63.3%, indicating sufficient water levels. Therefore, delaying irrigation is recommended to optimize water use and prevent overwatering. The pest risk for your crop remains low, which is excellent news.\n\nKeep monitoring soil moisture and plant health regularly."
+    }
+  },
+  {
+    "timestamp": "2026-05-04T05:14:52.572324",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 63.25,
+      "humidity": 53.78,
+      "temperature_c": 28.97,
+      "rainfall_mm": 0.0,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Delay Irrigation",
+      "pest_risk": "Low",
+      "confidence": 0.95,
+      "explanation": "Soil moisture at 63.2% with 0.0mm recent rain drives irrigation decision. Humidity at 53.8% and temperature 29.0C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": 0.0,
+        "pest_score": 0.319,
+        "moisture_score": 0.0,
+        "heat_score": 0.0,
+        "rain_relief": 0.0
+      },
+      "ai_rationale": "The recommendation to delay irrigation is appropriate; your soil moisture is at 63.25%, which is currently sufficient for your Paddy crop. Pest risk remains low as environmental conditions, including moderate humidity and temperature, are not currently conducive to a significant outbreak. However, with no recent rainfall and temperatures nearing 29\u00b0C, close monitoring of your paddy fields' water levels is crucial.\n\n**Actionable Recommendation:** Continue to monitor soil moisture and water levels closely, preparing to irrigate proactively if they begin to drop."
+    }
+  },
+  {
+    "timestamp": "2026-05-04T05:14:52.778221",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 63.25,
+      "humidity": 53.78,
+      "temperature_c": 28.97,
+      "rainfall_mm": 0.0,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Delay Irrigation",
+      "pest_risk": "Low",
+      "confidence": 0.95,
+      "explanation": "Soil moisture at 63.2% with 0.0mm recent rain drives irrigation decision. Humidity at 53.8% and temperature 29.0C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": 0.0,
+        "pest_score": 0.319,
+        "moisture_score": 0.0,
+        "heat_score": 0.0,
+        "rain_relief": 0.0
+      },
+      "ai_rationale": "Hello from FarmGideon! Your current soil moisture of 63.25% indicates sufficient water for your Paddy crop, making 'Delay Irrigation' the optimal choice to prevent overwatering and conserve resources. Pest risk is currently low, which is great news for your yield. For continued efficiency, regularly monitor soil moisture levels to ensure ideal conditions without unnecessary input."
+    }
+  },
+  {
+    "timestamp": "2026-05-04T05:15:13.161606",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 63.25,
+      "humidity": 53.78,
+      "temperature_c": 28.97,
+      "rainfall_mm": 0.0,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Delay Irrigation",
+      "pest_risk": "Low",
+      "confidence": 0.95,
+      "explanation": "Soil moisture at 63.2% with 0.0mm recent rain drives irrigation decision. Humidity at 53.8% and temperature 29.0C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": 0.0,
+        "pest_score": 0.319,
+        "moisture_score": 0.0,
+        "heat_score": 0.0,
+        "rain_relief": 0.0
+      },
+      "ai_rationale": null
+    }
+  },
+  {
+    "timestamp": "2026-05-04T05:15:15.305395",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 63.25,
+      "humidity": 53.78,
+      "temperature_c": 28.97,
+      "rainfall_mm": 0.0,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Delay Irrigation",
+      "pest_risk": "Low",
+      "confidence": 0.95,
+      "explanation": "Soil moisture at 63.2% with 0.0mm recent rain drives irrigation decision. Humidity at 53.8% and temperature 29.0C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": 0.0,
+        "pest_score": 0.319,
+        "moisture_score": 0.0,
+        "heat_score": 0.0,
+        "rain_relief": 0.0
+      },
+      "ai_rationale": "FarmGideon here! Your soil moisture at 63.25% is currently adequate for your Paddy crop, supported by 53.78% humidity, thus delaying irrigation is wise to prevent overwatering. The pest risk for your farm remains low. Continue to monitor soil moisture and environmental conditions closely."
+    }
+  },
+  {
+    "timestamp": "2026-05-04T05:23:00.722271",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 63.07,
+      "humidity": 53.44,
+      "temperature_c": 29.24,
+      "rainfall_mm": 0.0,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Delay Irrigation",
+      "pest_risk": "Low",
+      "confidence": 0.95,
+      "explanation": "Soil moisture at 63.1% with 0.0mm recent rain drives irrigation decision. Humidity at 53.4% and temperature 29.2C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": 0.0,
+        "pest_score": 0.321,
+        "moisture_score": 0.0,
+        "heat_score": 0.0,
+        "rain_relief": 0.0
+      },
+      "ai_rationale": "Your soil moisture is currently at a healthy 63.07%, so delaying irrigation is recommended to prevent overwatering and maintain optimal conditions for your Paddy crop. With current environmental factors, the pest risk remains low. Continue to monitor soil moisture and local weather conditions daily to proactively manage your farm."
+    }
+  },
+  {
+    "timestamp": "2026-05-04T05:26:10.668223",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 24.0,
+      "humidity": 35.0,
+      "temperature_c": 41.0,
+      "rainfall_mm": 0.0,
+      "crop_type": "Maize"
+    },
+    "output": {
+      "irrigation_action": "Reduce Flow",
+      "pest_risk": "Low",
+      "confidence": 0.67,
+      "explanation": "Soil moisture at 24.0% with 0.0mm recent rain drives irrigation decision. Humidity at 35.0% and temperature 41.0C shape pest risk for Maize.",
+      "score_breakdown": {
+        "irrigation_score": 0.422,
+        "pest_score": 0.358,
+        "moisture_score": 0.467,
+        "heat_score": 0.55,
+        "rain_relief": 0.0
+      },
+      "ai_rationale": "The \"Reduce Flow\" recommendation indicates that your Maize crop's current soil moisture of 24.0% is presently sufficient, optimizing water use efficiency. However, the extremely high temperature of 41.0\u00b0C and low humidity of 35.0% pose a significant risk of severe heat and drought stress to your crop, despite adequate soil moisture. Pest risk remains low at this time.\n\nMonitor your Maize closely for signs of heat stress like leaf rolling or wilting."
+    }
+  },
+  {
+    "timestamp": "2026-05-04T05:30:49.094309",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 62.88,
+      "humidity": 53.1,
+      "temperature_c": 29.5,
+      "rainfall_mm": 0.0,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Delay Irrigation",
+      "pest_risk": "Low",
+      "confidence": 0.95,
+      "explanation": "Soil moisture at 62.9% with 0.0mm recent rain drives irrigation decision. Humidity at 53.1% and temperature 29.5C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": 0.0,
+        "pest_score": 0.322,
+        "moisture_score": 0.0,
+        "heat_score": 0.0,
+        "rain_relief": 0.0
+      },
+      "ai_rationale": "Your current soil moisture of 62.88% is well within the optimal range for Paddy, so delaying irrigation is a smart move to prevent overwatering and conserve resources. We're pleased to note that the pest risk is currently low, indicating favorable conditions for your crop. Keep a close eye on the soil moisture and environmental data. Your actionable recommendation is to continue monitoring soil moisture and environmental conditions closely."
+    }
+  },
+  {
+    "timestamp": "2026-05-04T05:31:01.996388",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 62.88,
+      "humidity": 53.1,
+      "temperature_c": 29.5,
+      "rainfall_mm": 0.0,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Delay Irrigation",
+      "pest_risk": "Low",
+      "confidence": 0.95,
+      "explanation": "Soil moisture at 62.9% with 0.0mm recent rain drives irrigation decision. Humidity at 53.1% and temperature 29.5C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": 0.0,
+        "pest_score": 0.322,
+        "moisture_score": 0.0,
+        "heat_score": 0.0,
+        "rain_relief": 0.0
+      },
+      "ai_rationale": null
+    }
+  },
+  {
+    "timestamp": "2026-05-04T05:31:04.863831",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 62.88,
+      "humidity": 53.1,
+      "temperature_c": 29.5,
+      "rainfall_mm": 0.0,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Delay Irrigation",
+      "pest_risk": "Low",
+      "confidence": 0.95,
+      "explanation": "Soil moisture at 62.9% with 0.0mm recent rain drives irrigation decision. Humidity at 53.1% and temperature 29.5C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": 0.0,
+        "pest_score": 0.322,
+        "moisture_score": 0.0,
+        "heat_score": 0.0,
+        "rain_relief": 0.0
+      },
+      "ai_rationale": "FarmGideon here!\n\nYour farm's soil moisture is currently at a healthy 62.88%, indicating sufficient water for your Paddy crop, which is why delaying irrigation is recommended to prevent over-saturation and conserve water. Additionally, environmental conditions, including a temperature of 29.5\u00b0C and humidity of 53.1%, contribute to a low pest risk at this time.\n**Actionable recommendation:** Continue to monitor soil moisture levels closely, especially given the lack of recent rainfall, to maintain ideal conditions."
+    }
+  },
+  {
+    "timestamp": "2026-05-04T05:35:11.443656",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 62.78,
+      "humidity": 52.93,
+      "temperature_c": 29.63,
+      "rainfall_mm": 0.0,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Delay Irrigation",
+      "pest_risk": "Low",
+      "confidence": 0.95,
+      "explanation": "Soil moisture at 62.8% with 0.0mm recent rain drives irrigation decision. Humidity at 52.9% and temperature 29.6C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": 0.0,
+        "pest_score": 0.323,
+        "moisture_score": 0.0,
+        "heat_score": 0.0,
+        "rain_relief": 0.0
+      },
+      "ai_rationale": null
+    }
+  },
+  {
+    "timestamp": "2026-05-04T05:36:38.278448",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 24.0,
+      "humidity": 35.0,
+      "temperature_c": 41.0,
+      "rainfall_mm": 0.0,
+      "crop_type": "Maize"
+    },
+    "output": {
+      "irrigation_action": "Reduce Flow",
+      "pest_risk": "Low",
+      "confidence": 0.67,
+      "explanation": "Soil moisture at 24.0% with 0.0mm recent rain drives irrigation decision. Humidity at 35.0% and temperature 41.0C shape pest risk for Maize.",
+      "score_breakdown": {
+        "irrigation_score": 0.422,
+        "pest_score": 0.358,
+        "moisture_score": 0.467,
+        "heat_score": 0.55,
+        "rain_relief": 0.0
+      },
+      "ai_rationale": null
+    }
+  },
+  {
+    "timestamp": "2026-05-04T05:37:17.293129",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 24.0,
+      "humidity": 35.0,
+      "temperature_c": 41.0,
+      "rainfall_mm": 0.0,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Reduce Flow",
+      "pest_risk": "Low",
+      "confidence": 0.67,
+      "explanation": "Soil moisture at 24.0% with 0.0mm recent rain drives irrigation decision. Humidity at 35.0% and temperature 41.0C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": 0.422,
+        "pest_score": 0.358,
+        "moisture_score": 0.467,
+        "heat_score": 0.55,
+        "rain_relief": 0.0
+      },
+      "ai_rationale": null
+    }
+  },
+  {
+    "timestamp": "2026-05-04T05:37:23.668247",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 46.0,
+      "humidity": 82.0,
+      "temperature_c": 30.0,
+      "rainfall_mm": 18.0,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Delay Irrigation",
+      "pest_risk": "Medium",
+      "confidence": 0.95,
+      "explanation": "Soil moisture at 46.0% with 18.0mm recent rain drives irrigation decision. Humidity at 82.0% and temperature 30.0C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": -0.225,
+        "pest_score": 0.668,
+        "moisture_score": 0.0,
+        "heat_score": 0.0,
+        "rain_relief": 0.9
+      },
+      "ai_rationale": null
+    }
+  },
+  {
+    "timestamp": "2026-05-04T05:37:30.761349",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 58.0,
+      "humidity": 52.0,
+      "temperature_c": 27.0,
+      "rainfall_mm": 4.0,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Delay Irrigation",
+      "pest_risk": "Low",
+      "confidence": 0.95,
+      "explanation": "Soil moisture at 58.0% with 4.0mm recent rain drives irrigation decision. Humidity at 52.0% and temperature 27.0C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": -0.05,
+        "pest_score": 0.336,
+        "moisture_score": 0.0,
+        "heat_score": 0.0,
+        "rain_relief": 0.2
+      },
+      "ai_rationale": null
+    }
+  },
+  {
+    "timestamp": "2026-05-04T05:39:11.368265",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 62.64,
+      "humidity": 52.69,
+      "temperature_c": 29.81,
+      "rainfall_mm": 0.0,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Delay Irrigation",
+      "pest_risk": "Low",
+      "confidence": 0.95,
+      "explanation": "Soil moisture at 62.6% with 0.0mm recent rain drives irrigation decision. Humidity at 52.7% and temperature 29.8C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": 0.0,
+        "pest_score": 0.324,
+        "moisture_score": 0.0,
+        "heat_score": 0.0,
+        "rain_relief": 0.0
+      },
+      "ai_rationale": null
+    }
+  },
+  {
+    "timestamp": "2026-05-04T05:39:11.572558",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 62.64,
+      "humidity": 52.69,
+      "temperature_c": 29.81,
+      "rainfall_mm": 0.0,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Delay Irrigation",
+      "pest_risk": "Low",
+      "confidence": 0.95,
+      "explanation": "Soil moisture at 62.6% with 0.0mm recent rain drives irrigation decision. Humidity at 52.7% and temperature 29.8C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": 0.0,
+        "pest_score": 0.324,
+        "moisture_score": 0.0,
+        "heat_score": 0.0,
+        "rain_relief": 0.0
+      },
+      "ai_rationale": null
+    }
+  },
+  {
+    "timestamp": "2026-05-04T05:39:13.007187",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 62.64,
+      "humidity": 52.69,
+      "temperature_c": 29.81,
+      "rainfall_mm": 0.0,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Delay Irrigation",
+      "pest_risk": "Low",
+      "confidence": 0.95,
+      "explanation": "Soil moisture at 62.6% with 0.0mm recent rain drives irrigation decision. Humidity at 52.7% and temperature 29.8C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": 0.0,
+        "pest_score": 0.324,
+        "moisture_score": 0.0,
+        "heat_score": 0.0,
+        "rain_relief": 0.0
+      },
+      "ai_rationale": null
+    }
+  },
+  {
+    "timestamp": "2026-05-04T05:40:04.307735",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 62.59,
+      "humidity": 52.6,
+      "temperature_c": 29.88,
+      "rainfall_mm": 0.0,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Delay Irrigation",
+      "pest_risk": "Low",
+      "confidence": 0.95,
+      "explanation": "Soil moisture at 62.6% with 0.0mm recent rain drives irrigation decision. Humidity at 52.6% and temperature 29.9C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": 0.0,
+        "pest_score": 0.324,
+        "moisture_score": 0.0,
+        "heat_score": 0.0,
+        "rain_relief": 0.0
+      },
+      "ai_rationale": null
+    }
+  },
+  {
+    "timestamp": "2026-05-04T05:40:45.938802",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 46.0,
+      "humidity": 82.0,
+      "temperature_c": 30.0,
+      "rainfall_mm": 18.0,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Delay Irrigation",
+      "pest_risk": "Medium",
+      "confidence": 0.95,
+      "explanation": "Soil moisture at 46.0% with 18.0mm recent rain drives irrigation decision. Humidity at 82.0% and temperature 30.0C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": -0.225,
+        "pest_score": 0.668,
+        "moisture_score": 0.0,
+        "heat_score": 0.0,
+        "rain_relief": 0.9
+      },
+      "ai_rationale": null
+    }
+  },
+  {
+    "timestamp": "2026-05-04T05:43:55.461967",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 62.54,
+      "humidity": 52.52,
+      "temperature_c": 29.94,
+      "rainfall_mm": 0.0,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Delay Irrigation",
+      "pest_risk": "Low",
+      "confidence": 0.95,
+      "explanation": "Soil moisture at 62.5% with 0.0mm recent rain drives irrigation decision. Humidity at 52.5% and temperature 29.9C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": 0.0,
+        "pest_score": 0.325,
+        "moisture_score": 0.0,
+        "heat_score": 0.0,
+        "rain_relief": 0.0
+      },
+      "ai_rationale": null
+    }
+  },
+  {
+    "timestamp": "2026-05-04T05:43:55.526797",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 62.54,
+      "humidity": 52.52,
+      "temperature_c": 29.94,
+      "rainfall_mm": 0.0,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Delay Irrigation",
+      "pest_risk": "Low",
+      "confidence": 0.95,
+      "explanation": "Soil moisture at 62.5% with 0.0mm recent rain drives irrigation decision. Humidity at 52.5% and temperature 29.9C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": 0.0,
+        "pest_score": 0.325,
+        "moisture_score": 0.0,
+        "heat_score": 0.0,
+        "rain_relief": 0.0
+      },
+      "ai_rationale": null
+    }
+  },
+  {
+    "timestamp": "2026-05-04T05:44:50.003902",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 58.0,
+      "humidity": 52.0,
+      "temperature_c": 27.0,
+      "rainfall_mm": 4.0,
+      "crop_type": "Groundnut"
+    },
+    "output": {
+      "irrigation_action": "Delay Irrigation",
+      "pest_risk": "Low",
+      "confidence": 0.95,
+      "explanation": "Soil moisture at 58.0% with 4.0mm recent rain drives irrigation decision. Humidity at 52.0% and temperature 27.0C shape pest risk for Groundnut.",
+      "score_breakdown": {
+        "irrigation_score": -0.05,
+        "pest_score": 0.336,
+        "moisture_score": 0.0,
+        "heat_score": 0.0,
+        "rain_relief": 0.2
+      },
+      "ai_rationale": null
+    }
+  },
+  {
+    "timestamp": "2026-05-04T05:45:23.693240",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 24.0,
+      "humidity": 35.0,
+      "temperature_c": 41.0,
+      "rainfall_mm": 0.0,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Reduce Flow",
+      "pest_risk": "Low",
+      "confidence": 0.67,
+      "explanation": "Soil moisture at 24.0% with 0.0mm recent rain drives irrigation decision. Humidity at 35.0% and temperature 41.0C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": 0.422,
+        "pest_score": 0.358,
+        "moisture_score": 0.467,
+        "heat_score": 0.55,
+        "rain_relief": 0.0
+      },
+      "ai_rationale": null
+    }
+  },
+  {
+    "timestamp": "2026-05-04T05:45:29.120609",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 46.0,
+      "humidity": 82.0,
+      "temperature_c": 30.0,
+      "rainfall_mm": 18.0,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Delay Irrigation",
+      "pest_risk": "Medium",
+      "confidence": 0.95,
+      "explanation": "Soil moisture at 46.0% with 18.0mm recent rain drives irrigation decision. Humidity at 82.0% and temperature 30.0C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": -0.225,
+        "pest_score": 0.668,
+        "moisture_score": 0.0,
+        "heat_score": 0.0,
+        "rain_relief": 0.9
+      },
+      "ai_rationale": null
+    }
+  },
+  {
+    "timestamp": "2026-05-04T05:45:35.407536",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 58.0,
+      "humidity": 52.0,
+      "temperature_c": 27.0,
+      "rainfall_mm": 4.0,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Delay Irrigation",
+      "pest_risk": "Low",
+      "confidence": 0.95,
+      "explanation": "Soil moisture at 58.0% with 4.0mm recent rain drives irrigation decision. Humidity at 52.0% and temperature 27.0C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": -0.05,
+        "pest_score": 0.336,
+        "moisture_score": 0.0,
+        "heat_score": 0.0,
+        "rain_relief": 0.2
+      },
+      "ai_rationale": null
+    }
+  },
+  {
+    "timestamp": "2026-05-04T07:59:45.516466",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 58.94,
+      "humidity": 48.75,
+      "temperature_c": 32.85,
+      "rainfall_mm": 0.36,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Delay Irrigation",
+      "pest_risk": "Low",
+      "confidence": 0.91,
+      "explanation": "Soil moisture at 58.9% with 0.4mm recent rain drives irrigation decision. Humidity at 48.8% and temperature 32.9C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": 0.038,
+        "pest_score": 0.344,
+        "moisture_score": 0.0,
+        "heat_score": 0.143,
+        "rain_relief": 0.018
+      },
+      "ai_rationale": "Your Paddy field's soil moisture is currently adequate at 58.94%, justifying the \"Delay Irrigation\" recommendation even with the warm 32.85\u00b0C temperature. The pest risk for your farm is low. Continue to monitor soil moisture closely, especially given the high temperatures which can increase evaporation."
+    }
+  },
+  {
+    "timestamp": "2026-05-04T08:00:07.947781",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 24.0,
+      "humidity": 35.0,
+      "temperature_c": 41.0,
+      "rainfall_mm": 0.0,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Reduce Flow",
+      "pest_risk": "Low",
+      "confidence": 0.67,
+      "explanation": "Soil moisture at 24.0% with 0.0mm recent rain drives irrigation decision. Humidity at 35.0% and temperature 41.0C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": 0.422,
+        "pest_score": 0.358,
+        "moisture_score": 0.467,
+        "heat_score": 0.55,
+        "rain_relief": 0.0
+      },
+      "ai_rationale": "Hello there! Let's get your farm insights sorted.\n\nYour irrigation flow is recommended for reduction because the soil moisture is currently 24.0%, which is sufficient for your Paddy crop, preventing overwatering. Despite the high temperature of 41.0\u00b0C and low humidity increasing evaporation, current soil conditions suggest a reduced flow will maintain optimal water levels. Pest risk is currently low. Given the extreme temperature, **closely monitor your crop for any signs of heat stress.**"
+    }
+  },
+  {
+    "timestamp": "2026-05-04T08:00:55.139099",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 46.0,
+      "humidity": 82.0,
+      "temperature_c": 30.0,
+      "rainfall_mm": 18.0,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Delay Irrigation",
+      "pest_risk": "Medium",
+      "confidence": 0.95,
+      "explanation": "Soil moisture at 46.0% with 18.0mm recent rain drives irrigation decision. Humidity at 82.0% and temperature 30.0C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": -0.225,
+        "pest_score": 0.668,
+        "moisture_score": 0.0,
+        "heat_score": 0.0,
+        "rain_relief": 0.9
+      },
+      "ai_rationale": "Given the recent 18mm rainfall, delaying irrigation is a smart move as your Paddy fields currently have sufficient soil moisture at 46%, preventing overwatering and optimizing resource use. A medium pest risk is indicated, likely influenced by the high 82% humidity and warm 30\u00b0C temperatures, which can be favorable for certain pests. Please conduct regular field inspections to detect and address any pest activity promptly."
+    }
+  },
+  {
+    "timestamp": "2026-05-04T08:01:12.691964",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 58.88,
+      "humidity": 48.73,
+      "temperature_c": 32.87,
+      "rainfall_mm": 0.39,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Delay Irrigation",
+      "pest_risk": "Low",
+      "confidence": 0.91,
+      "explanation": "Soil moisture at 58.9% with 0.4mm recent rain drives irrigation decision. Humidity at 48.7% and temperature 32.9C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": 0.038,
+        "pest_score": 0.345,
+        "moisture_score": 0.0,
+        "heat_score": 0.143,
+        "rain_relief": 0.019
+      },
+      "ai_rationale": null
+    }
+  },
+  {
+    "timestamp": "2026-05-04T08:01:18.833216",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 58.88,
+      "humidity": 48.73,
+      "temperature_c": 32.87,
+      "rainfall_mm": 0.39,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Delay Irrigation",
+      "pest_risk": "Low",
+      "confidence": 0.91,
+      "explanation": "Soil moisture at 58.9% with 0.4mm recent rain drives irrigation decision. Humidity at 48.7% and temperature 32.9C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": 0.038,
+        "pest_score": 0.345,
+        "moisture_score": 0.0,
+        "heat_score": 0.143,
+        "rain_relief": 0.019
+      },
+      "ai_rationale": "Your current soil moisture of 58.88% is sufficient for your Paddy crop, thus delaying irrigation is recommended to prevent overwatering and optimize water use. Despite the high temperature of 32.87\u00b0C, current moisture levels are adequate. Environmental factors indicate a low pest risk for your crop at this time. However, with consistent high temperatures, continue to monitor soil moisture closely for rapid evaporation and adjust as needed."
+    }
+  },
+  {
+    "timestamp": "2026-05-04T08:03:51.861554",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 58.82,
+      "humidity": 48.7,
+      "temperature_c": 32.89,
+      "rainfall_mm": 0.41,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Delay Irrigation",
+      "pest_risk": "Low",
+      "confidence": 0.91,
+      "explanation": "Soil moisture at 58.8% with 0.4mm recent rain drives irrigation decision. Humidity at 48.7% and temperature 32.9C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": 0.038,
+        "pest_score": 0.345,
+        "moisture_score": 0.0,
+        "heat_score": 0.145,
+        "rain_relief": 0.02
+      },
+      "ai_rationale": "Your farm's soil moisture is currently at a healthy 58.82%, indicating sufficient water for your Paddy crop, supported by recent minimal rainfall. Therefore, delaying irrigation is the optimal choice to prevent overwatering and conserve resources. The current environmental conditions also indicate a low pest risk for your farm.\n\n**Recommendation:** Continuously monitor soil moisture levels, especially with the warm temperatures, to anticipate future irrigation needs."
+    }
+  },
+  {
+    "timestamp": "2026-05-04T08:03:56.005300",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 58.82,
+      "humidity": 48.7,
+      "temperature_c": 32.89,
+      "rainfall_mm": 0.41,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Delay Irrigation",
+      "pest_risk": "Low",
+      "confidence": 0.91,
+      "explanation": "Soil moisture at 58.8% with 0.4mm recent rain drives irrigation decision. Humidity at 48.7% and temperature 32.9C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": 0.038,
+        "pest_score": 0.345,
+        "moisture_score": 0.0,
+        "heat_score": 0.145,
+        "rain_relief": 0.02
+      },
+      "ai_rationale": "The recommendation to delay irrigation is based on your current soil moisture of 58.82%, which is adequate for your Paddy crop, helping conserve water and prevent over-saturation. While temperatures are high (32.89\u00b0C) and will increase evaporation, immediate irrigation is not critical. Your pest risk is currently assessed as low. To maintain optimal conditions, closely monitor soil moisture levels, especially if temperatures remain high, to ensure timely watering when needed."
+    }
+  },
+  {
+    "timestamp": "2026-05-04T08:05:31.470262",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 58.76,
+      "humidity": 48.67,
+      "temperature_c": 32.91,
+      "rainfall_mm": 0.44,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Delay Irrigation",
+      "pest_risk": "Low",
+      "confidence": 0.91,
+      "explanation": "Soil moisture at 58.8% with 0.4mm recent rain drives irrigation decision. Humidity at 48.7% and temperature 32.9C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": 0.038,
+        "pest_score": 0.345,
+        "moisture_score": 0.0,
+        "heat_score": 0.145,
+        "rain_relief": 0.022
+      },
+      "ai_rationale": "Hello!\n\nYour irrigation is currently delayed as the soil moisture stands at a healthy 58.76% for your Paddy crop, indicating sufficient water levels. Environmental data also suggests a low pest risk at this time. However, with temperatures at 32.91\u00b0C and 48.67% humidity, it's always wise to remain vigilant. Continue to monitor your crop daily for any changes in soil moisture or early signs of stress."
+    }
+  },
+  {
+    "timestamp": "2026-05-04T08:05:32.415180",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 58.76,
+      "humidity": 48.67,
+      "temperature_c": 32.91,
+      "rainfall_mm": 0.44,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Delay Irrigation",
+      "pest_risk": "Low",
+      "confidence": 0.91,
+      "explanation": "Soil moisture at 58.8% with 0.4mm recent rain drives irrigation decision. Humidity at 48.7% and temperature 32.9C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": 0.038,
+        "pest_score": 0.345,
+        "moisture_score": 0.0,
+        "heat_score": 0.145,
+        "rain_relief": 0.022
+      },
+      "ai_rationale": "FarmGideon here!\n\nThe recommendation to **Delay Irrigation** for your Paddy crop is due to the healthy soil moisture level of 58.76%. This indicates sufficient water currently, minimizing the need for immediate additional input. Your **Pest Risk** remains low.\n\nWe advise you to continue monitoring soil moisture daily to ensure your Paddy maintains optimal hydration without overwatering."
+    }
+  },
+  {
+    "timestamp": "2026-05-04T08:07:28.012653",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 58.7,
+      "humidity": 48.65,
+      "temperature_c": 32.93,
+      "rainfall_mm": 0.47,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Delay Irrigation",
+      "pest_risk": "Low",
+      "confidence": 0.91,
+      "explanation": "Soil moisture at 58.7% with 0.5mm recent rain drives irrigation decision. Humidity at 48.6% and temperature 32.9C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": 0.038,
+        "pest_score": 0.346,
+        "moisture_score": 0.0,
+        "heat_score": 0.146,
+        "rain_relief": 0.024
+      },
+      "ai_rationale": "FarmGideon here!\n\nDelaying irrigation is recommended as your soil moisture is optimal at 58.7%, supplemented by recent light rainfall. This conserves water while ensuring your Paddy crop has adequate moisture. Pest risk is currently low. However, with temperatures at 32.93\u00b0C, monitor soil moisture levels diligently for any rapid changes."
+    }
+  },
+  {
+    "timestamp": "2026-05-04T09:23:37.298127",
+    "farm_id": "farm_ed0decca",
+    "input": {
+      "farm_id": "farm_ed0decca",
+      "soil_moisture": 56.49,
+      "humidity": 48.37,
+      "temperature_c": 33.15,
+      "rainfall_mm": 1.47,
+      "crop_type": "Paddy"
+    },
+    "output": {
+      "irrigation_action": "Delay Irrigation",
+      "pest_risk": "Low",
+      "confidence": 0.92,
+      "explanation": "Soil moisture at 56.5% with 1.5mm recent rain drives irrigation decision. Humidity at 48.4% and temperature 33.1C shape pest risk for Paddy.",
+      "score_breakdown": {
+        "irrigation_score": 0.029,
+        "pest_score": 0.359,
+        "moisture_score": 0.0,
+        "heat_score": 0.157,
+        "rain_relief": 0.073
+      },
+      "ai_rationale": "Your paddy fields currently have healthy soil moisture at 56.49% and recently received 1.47mm of rainfall, making delaying irrigation a smart move to prevent over-saturation. Despite the warm 33.15\u00b0C, pest risk is reassuringly low for now. However, sustained high temperatures can increase water evaporation.\n\n**Actionable Recommendation:** Continue to monitor soil moisture levels closely, especially during peak afternoon heat, to ensure optimal hydration for your paddy."
+    }
   }
 ]

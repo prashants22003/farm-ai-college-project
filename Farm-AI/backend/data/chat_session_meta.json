@@ -1,6 +1,10 @@
 {
   "dashboard-summary": {
     "last_resolved_farm_id": "farm_ed0decca",
-    "updated_at": "2026-05-03T22:41:20.296183"
+    "updated_at": "2026-05-04T09:23:31.725215"
+  },
+  "dc414c8e-8551-4366-b9ba-169a7ed390d7": {
+    "last_resolved_farm_id": "farm_ed0decca",
+    "updated_at": "2026-05-04T08:03:19.096761"
   }
 }
